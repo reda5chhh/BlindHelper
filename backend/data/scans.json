@@ -1,0 +1,229 @@
+[
+  {
+    "id": "93d7886d-5c3f-4e78-a4f7-adcffcd9af34",
+    "objects": [
+      {
+        "class": "laptop",
+        "score": 0.89,
+        "bbox": [
+          -4,
+          108,
+          642,
+          395
+        ]
+      }
+    ],
+    "primaryObject": "laptop",
+    "description": "I see a laptop (89% confident)",
+    "text": "I see a laptop (89% confident)",
+    "rawText": "I see a laptop (89% confident)",
+    "blocks": [],
+    "createdAt": 1766844410033
+  },
+  {
+    "id": "c658413a-1b37-4888-9d73-33018c3f6a78",
+    "objects": [
+      {
+        "class": "laptop",
+        "score": 0.9,
+        "bbox": [
+          54,
+          36,
+          574,
+          367
+        ]
+      }
+    ],
+    "primaryObject": "laptop",
+    "description": "I see a laptop (90% confident)",
+    "text": "I see a laptop (90% confident)",
+    "rawText": "I see a laptop (90% confident)",
+    "blocks": [],
+    "createdAt": 1766844491078
+  },
+  {
+    "id": "1e141a3e-cecc-4feb-8ae0-8a559886633e",
+    "objects": [
+      {
+        "class": "person",
+        "score": 0.79,
+        "bbox": [
+          58,
+          153,
+          570,
+          483
+        ]
+      }
+    ],
+    "primaryObject": "person",
+    "description": "I see a person (79% confident)",
+    "text": "I see a person (79% confident)",
+    "rawText": "I see a person (79% confident)",
+    "blocks": [],
+    "createdAt": 1766844525248
+  },
+  {
+    "id": "6dbe74a2-9e81-4eac-9408-60bbcb7ea77c",
+    "objects": [
+      {
+        "class": "person",
+        "score": 0.7,
+        "bbox": [
+          84,
+          176,
+          513,
+          329
+        ]
+      },
+      {
+        "class": "person",
+        "score": 0.54,
+        "bbox": [
+          111,
+          73,
+          421,
+          243
+        ]
+      }
+    ],
+    "primaryObject": "person",
+    "description": "I see a person (70% confident) and a person (54% confident)",
+    "text": "I see a person (70% confident) and a person (54% confident)",
+    "rawText": "I see a person (70% confident) and a person (54% confident)",
+    "blocks": [],
+    "createdAt": 1766844566369
+  },
+  {
+    "id": "db7a53f7-bbc7-4665-bb70-a4577701f436",
+    "objects": [
+      {
+        "class": "cell phone",
+        "score": 0.6,
+        "bbox": [
+          180,
+          215,
+          283,
+          124
+        ]
+      }
+    ],
+    "primaryObject": "cell phone",
+    "description": "I see a cell phone (60% confident)",
+    "text": "I see a cell phone (60% confident)",
+    "rawText": "I see a cell phone (60% confident)",
+    "blocks": [],
+    "createdAt": 1766844635422
+  },
+  {
+    "id": "ab7d578f-600b-4032-97d6-807159f3cb4b",
+    "objects": [
+      {
+        "class": "bottle",
+        "score": 0.98,
+        "bbox": [
+          234,
+          170,
+          192,
+          313
+        ]
+      },
+      {
+        "class": "laptop",
+        "score": 0.57,
+        "bbox": [
+          314,
+          19,
+          327,
+          244
+        ]
+      }
+    ],
+    "primaryObject": "bottle",
+    "description": "I see a bottle (98% confident) and a laptop (57% confident)",
+    "text": "I see a bottle (98% confident) and a laptop (57% confident)",
+    "rawText": "I see a bottle (98% confident) and a laptop (57% confident)",
+    "blocks": [],
+    "createdAt": 1766844707523
+  },
+  {
+    "id": "96220e19-e2d4-43b9-9ec6-c4c0d3997fa5",
+    "objects": [
+      {
+        "class": "laptop",
+        "score": 0.8,
+        "bbox": [
+          3,
+          36,
+          634,
+          431
+        ]
+      }
+    ],
+    "primaryObject": "laptop",
+    "description": "I see a laptop (80% confident)",
+    "text": "I see a laptop (80% confident)",
+    "rawText": "I see a laptop (80% confident)",
+    "blocks": [],
+    "createdAt": 1766846210766
+  },
+  {
+    "id": "a6009c46-2fea-4af1-b5df-e263135e80bc",
+    "objects": [],
+    "primaryObject": "",
+    "description": "",
+    "text": "| Perfect! [lll Backend server restarted successfully! | The server is now running with the | tesseract. js library installed. | Both servers are now running: | ed Hl Backend: nhttp://lccalhost:z3001 | (with OCR support) | « El Frontend: Running Now you can use: e Text scanning - Works with the image editor and cropping Il - Items scanning - Automatic photo capture and object identification Try taking a text scan now - it should work without the error! Good @ Bad 2 oe] ~~ | <— O Files With Chan... = Review Changes | Ask anything (Cirl+L), @ to mention, 7 for workfl | $= ~~ Planning ~ Claude Sonnet ... O@ ice | | : i —————  S  l UTF-8 LF £3) JSON Antigravity - Settings o Sa 19:36 © ww © @® IV FE ENG Lg,402025 WO |",
+    "rawText": "| Perfect! [lll Backend server restarted\nsuccessfully!\n| The server is now running with the\n| tesseract. js library installed.\n| Both servers are now running:\n| ed Hl Backend: nhttp://lccalhost:z3001\n| (with OCR support)\n| « El Frontend: Running\nNow you can use:\ne Text scanning - Works with the image\neditor and cropping Il\n- Items scanning - Automatic photo\ncapture and object identification\nTry taking a text scan now - it should work\nwithout the error!\nGood @ Bad 2\noe]\n~~\n| <— O Files With Chan... = Review Changes\n| Ask anything (Cirl+L), @ to mention, 7 for workfl\n| $= ~~ Planning ~ Claude Sonnet ... O@ ice |\n| : i —————  S  l\nUTF-8 LF £3) JSON Antigravity - Settings o\nSa 19:36\n© ww © @® IV FE ENG Lg,402025 WO |",
+    "blocks": [],
+    "createdAt": 1766947055609
+  },
+  {
+    "id": "d24d563d-8d20-4bee-bc08-4be6e9575c19",
+    "objects": [],
+    "primaryObject": "",
+    "description": "",
+    "text": "Waldrough 8 mines go © | Wad eT TE eel | 0 Try it and let me know if you get bef o What's Next descriptions! \" Thesame approach canbe applied totedt scanning with MicrosoRt TOR foreven etter OR ~~ ——————— accuracy. Let me low you'd fk to add that tol ; fhereis an enor U 3 Summary 0 : : : ) Thought for 1s IB Hugging Face BLIP integrated for object detection UJ Natural language scene descriptions Let me check the backend logs tose UB Smart falloack to COCO-$5D eto i occuring U' | Backend server running with new mode TS i U1 Ready totest B - U ETT re : 0 Problems Output Debug Console we J Antigraity Agent - backend +v@0 i Clg | Wl BE serdpt.snc = https: //js.stripe.con’vd/\"; i y | : script.async = true; oH 0 docunent, head. appendChild (script); IE M } ay (/seript) Ea M <body) bo",
+    "rawText": "Waldrough 8 mines go © | Wad\neT TE eel |\n0 Try it and let me know if you get bef\no What's Next descriptions!\n\" Thesame approach canbe applied totedt scanning with MicrosoRt TOR foreven etter OR ~~ ———————\naccuracy. Let me low you'd fk to add that tol\n; fhereis an enor\nU 3\nSummary\n0 : : : ) Thought for 1s\nIB Hugging Face BLIP integrated for object detection\nUJ Natural language scene descriptions Let me check the backend logs tose\nUB Smart falloack to COCO-$5D eto i occuring\nU' | Backend server running with new mode TS i\nU1 Ready totest B -\nU ETT re :\n0 Problems Output Debug Console we J Antigraity Agent - backend +v@0 i Clg\n| Wl\nBE serdpt.snc = https: //js.stripe.con’vd/\"; i y |\n: script.async = true; oH\n0 docunent, head. appendChild (script); IE\nM } ay\n(/seript) Ea\nM <body) bo",
+    "blocks": [],
+    "createdAt": 1766948846782
+  },
+  {
+    "id": "7db774d6-1806-4aa3-ad77-9981765e94d2",
+    "objects": [],
+    "primaryObject": "",
+    "description": "",
+    "text": "Hugging Face Al Integration 4 VO = — = 1. Tesseract extracts text from image | | OCR) 2. Hugging Face cleans and structussres | the tect 3. You get more readable, commected text Benefits * Foes OCR errors and typos * Betier grammar and formatting * More natural text output Restart backend to apply: - Press Ciol+C in backend testinal = Run npm start Then try text scanning —- you'll get deaner, more readable text! e = < [9 O Files With Chan... = Review Changes Ask anything (Cixi: 1). @ to mention, / for workifl | _ ~~",
+    "rawText": "Hugging Face Al Integration 4 VO = — =\n1. Tesseract extracts text from image |\n| OCR)\n2. Hugging Face cleans and structussres\n| the tect\n3. You get more readable, commected\ntext\nBenefits\n* Foes OCR errors and typos\n* Betier grammar and formatting\n* More natural text output\nRestart backend to apply:\n- Press Ciol+C in backend testinal\n= Run npm start\nThen try text scanning —- you'll get\ndeaner, more readable text!\ne\n=\n< [9 O Files With Chan... = Review Changes\nAsk anything (Cixi: 1). @ to mention, / for workifl | _\n~~",
+    "blocks": [],
+    "createdAt": 1766949119537
+  },
+  {
+    "id": "e98aaf86-6e75-4657-8fdf-ba4154e77bdf",
+    "objects": [],
+    "primaryObject": "",
+    "description": "",
+    "text": "| > Thought for 5s | 1 understand! You want it to work silently in the background - no messages, just | automatically give you cleaner text. Let me | remove all the “Hugging Face\" mentions and console logs:\n\nEdited Js serverjs +3 _7 Open diff £2 Emor while editing Js textProcessinc © Perfect! I've removed all the console logs. Now the text Processing happens completely silently in the background. Restart the backend (Ctrl+C then npm star\n\nt ) and when you scan text, it will automatically be cleaned and structured without showing any \"Hugging Face\" messages - you'll just get better text!",
+    "rawText": "| > Thought for 5s\n| 1 understand! You want it to work silently in\nthe background - no messages, just\n| automatically give you cleaner text. Let me\n| remove all the “Hugging Face\" mentions\nand console logs:\n\nEdited Js serverjs +3 _7 Open diff\n£2 Emor while editing Js textProcessinc ©\nPerfect! I've removed all the console logs.\nNow the text Processing happens\ncompletely silently in the background.\nRestart the backend (Ctrl+C then npm star\n\nt ) and when you scan text, it will\nautomatically be cleaned and structured\nwithout showing any \"Hugging Face\"\nmessages - you'll just get better text!",
+    "blocks": [],
+    "createdAt": 1766949313969
+  },
+  {
+    "id": "0339cee0-d292-43b6-be81-2f5c3a971276",
+    "objects": [],
+    "primaryObject": "",
+    "description": "",
+    "text": "EE I sl iin vl SI BP CV Nh v  L 4 * EE J : 2 a fas TA. or ATE N ' - x - ECOLE MAROCAINE DES 2 . SCIENCES DE L'INGENIEUR “ HONORIS UNL L I CIN IN DISET EES »s. 5! CERTIFICAT DE SCOLARITT  § ~ — 4 12 | | 1, ’ Ecole Marocaine des Sciences de IVingénicur 3 & Le Directeur de I'Ecole Marocaine des Sciences de L'ingénieur % Certifie que : M. CHOUIKH MOHAMED REDA | Né le : 06/11/2003 3 TAROUDANT Est régulierement inscrit en 4eme Année Ingénierie informatique et Réseaux, Sous le n° C-2023-000983 . Pour l'année universitaire : 2025-2026 < - . . CASABLANCA, le EEC EEEX EE EE EE Ri i los 20% ue Pyrectedr = . pa . = - 54 irnces oO Ge Tél oO ie: 05 22 54 11 66 154 Rue ©! Balt - Casablanca - Téléphone : 03 22 00 5878 ori port Mr or i» hy ho v mT Be er WE aE er aths Sr o Jr - po iT] . = > ee 52]",
+    "rawText": "EE I sl iin vl SI BP CV Nh v  L 4\n* EE J : 2 a fas TA. or ATE N ' - x -\nECOLE MAROCAINE DES 2\n. SCIENCES DE L'INGENIEUR “\nHONORIS UNL L I CIN IN DISET EES »s.\n5!\nCERTIFICAT DE SCOLARITT  §\n~ — 4 12 | | 1, ’\nEcole Marocaine des Sciences de IVingénicur 3\n&\nLe Directeur de I'Ecole Marocaine des Sciences de L'ingénieur %\nCertifie que : M. CHOUIKH MOHAMED REDA |\nNé le : 06/11/2003 3 TAROUDANT\nEst régulierement inscrit en 4eme Année Ingénierie\ninformatique et Réseaux,\nSous le n° C-2023-000983\n. Pour l'année universitaire : 2025-2026\n< - . . CASABLANCA, le EEC EEEX EE EE EE Ri i\nlos 20% ue Pyrectedr =\n. pa . = - 54 irnces oO Ge Tél oO ie: 05 22 54 11 66\n154 Rue ©! Balt - Casablanca - Téléphone : 03 22 00 5878 ori port Mr or i» hy ho v\nmT Be er WE aE\ner aths Sr o Jr - po iT] . = > ee 52]",
+    "blocks": [],
+    "createdAt": 1766949828159
+  },
+  {
+    "id": "f823f5c4-80f3-4655-95d6-bc251255d108",
+    "objects": [],
+    "primaryObject": "",
+    "description": "",
+    "text": "| reaps. C( . Pinions abo . w ? . ut ith: Interview Your partner about thant Methods dO you apres ar di \\ . ’ -1 ews d oi HM Oisagres | 1 Cold-calling (randomly Phoning prospective oon oe reasons for your ANLwers,. 2 Mailshots (b, lk adh oo - - tustomers) can serve 4 USE Duron. 3 Social d Co rversng sen by post) should be banned, oo ocial media marketing (via YouTube, \\ uo television marketing, 2, Facebook, ete.) will S00n replace print and 4 Text messaging is an acceptable way to market to customers, 5 Idon’t mind pop-up adverts on my favourite websites if it helps to keep them free 6 (Catalogues are a thing of the past. Most people want to consult websites now 7 I'm happy to receive e-mails about special promotions. 8 Word-of-mouth referral is a powerful form of marketing, 4) CD1.28 Listen to the first part of an interview with Dr Jonathan Reynolds, Academic Director of the Oxford Institute of Retail Management and lecturer at the Said Business School. Complete this information with no more than three words in each gap. Customer relationship management, CRM for short, refers to the systems and processes that companies useto. ... ....\".Some people associate CRM with the software used to manage interactions, such as e-mails and ............\". CRM is a way for organisations to create more... ...” businesses where the customer experience is ............ of everything that the company thinks and feels about its market. Although CRM software seems systematic and mechanical, in a mass market it can help to record personal .... At the same time, it helps to manage interactions efficiently and provide a ........\" to the customer.",
+    "rawText": "| reaps. C(\n. Pinions abo .\nw ? . ut\nith: Interview Your partner about thant Methods dO you apres ar di \\\n. ’ -1 ews d oi HM Oisagres |\n1 Cold-calling (randomly Phoning prospective oon oe reasons for your ANLwers,.\n2 Mailshots (b, lk adh oo - - tustomers) can serve 4 USE Duron.\n3 Social d Co rversng sen by post) should be banned, oo\nocial media marketing (via YouTube, \\ uo\ntelevision marketing, 2, Facebook, ete.) will S00n replace print and\n4 Text messaging is an acceptable way to market to customers,\n5 Idon’t mind pop-up adverts on my favourite websites if it helps to keep them free\n6 (Catalogues are a thing of the past. Most people want to consult websites now\n7 I'm happy to receive e-mails about special promotions.\n8 Word-of-mouth referral is a powerful form of marketing,\n4) CD1.28 Listen to the first part of an interview with Dr Jonathan Reynolds,\nAcademic Director of the Oxford Institute of Retail Management and lecturer\nat the Said Business School. Complete this information with no more than\nthree words in each gap.\nCustomer relationship management, CRM for short, refers to the systems and processes\nthat companies useto. ... ....\".Some people associate CRM with the software used to\nmanage interactions, such as e-mails and ............\".\nCRM is a way for organisations to create more... ...” businesses where the customer\nexperience is ............ of everything that the company thinks and feels about its market.\nAlthough CRM software seems systematic and mechanical, in a mass market it can help\nto record personal .... At the same time, it helps to manage interactions efficiently\nand provide a ........\" to the customer.",
+    "blocks": [],
+    "createdAt": 1766949947726
+  }
+]
