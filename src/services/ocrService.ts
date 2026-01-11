@@ -1,5 +1,5 @@
-import * as FileSystem from 'expo-file-system/legacy';
 import { getBackendApiKeyHeaders, getBackendBaseUrl } from '@/src/services/backendService';
+import * as FileSystem from 'expo-file-system/legacy';
 
 export type OcrResult = {
   rawText: string;
@@ -47,7 +47,7 @@ export async function recognizeTextFromImage(imageUri: string, languageHint?: st
 
   // Add timeout to prevent hanging forever
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 90000); // 90 second timeout (Tesseract init can be slow)
+  const timeoutId = setTimeout(() => controller.abort(), 180000); // 3 minute timeout (Tesseract needs time for initialization + multiple variant processing)
 
   try {
     const backendUrl = getBackendBaseUrl();

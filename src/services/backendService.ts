@@ -21,9 +21,9 @@ export type BackendClientConfig = {
 
 // For phone/emulator testing: use your computer's IP address
 // For web browser testing: use localhost
-// Current computer IP: 172.20.10.2 (from Metro bundler - your current network)
+// Current computer IP: 172.20.10.4 (from ipconfig - your current network)
 // Note: If testing on Android Emulator specifically, use 10.0.2.2
-const DEFAULT_BASE_URL = 'http://172.20.10.2:3001';
+const DEFAULT_BASE_URL = 'http://172.20.10.4:3001';
 
 let backendClientConfig: BackendClientConfig = {};
 

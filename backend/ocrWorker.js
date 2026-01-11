@@ -20,7 +20,7 @@ process.on('unhandledRejection', (err) => {
 });
 
 /**
- * Create multiple preprocessing variants to try different approaches
+ * Create preprocessing variant optimized for speed and quality
  */
 async function createPreprocessingVariants(buffer) {
   const variants = [];
@@ -34,7 +34,8 @@ async function createPreprocessingVariants(buffer) {
     const scale = targetWidth / (metadata.width || 3000);
     const targetHeight = Math.round((metadata.height || 2000) * scale);
 
-    // Variant 1: Standard preprocessing with moderate contrast (good for printed documents)
+    // Optimized single variant: Standard preprocessing with moderate contrast
+    // This works best for most printed documents and reduces processing time
     try {
       const standard = await sharp(buffer)
         .resize(targetWidth, targetHeight, { fit: 'inside', kernel: 'lanczos3' })
@@ -47,21 +48,6 @@ async function createPreprocessingVariants(buffer) {
       variants.push({ name: 'standard', buffer: standard });
     } catch (e) {
       console.error('Standard variant failed:', e.message);
-    }
-
-    // Variant 2: High contrast for low quality/difficult images
-    try {
-      const highContrast = await sharp(buffer)
-        .resize(targetWidth, targetHeight, { fit: 'inside', kernel: 'lanczos3' })
-        .grayscale()
-        .normalize()
-        .linear(2.0, -40)
-        .sharpen({ sigma: 2.0 })
-        .png()
-        .toBuffer();
-      variants.push({ name: 'high-contrast', buffer: highContrast });
-    } catch (e) {
-      console.error('High contrast variant failed:', e.message);
     }
 
   } catch (e) {
